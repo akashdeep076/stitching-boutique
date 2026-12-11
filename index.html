@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia Atelier — Bespoke Stitching &amp; Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrapper">
+      <a href="#top" class="brand-logo">Aurelia <span>Atelier</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav">
+        <ul class="nav-list">
+          <li><a href="#about">Our Craft</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">How It Works</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#booking" class="btn btn-sm">Book Fitting</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Bespoke Tailoring &amp; Custom Couture</p>
+          <h1>Garments Tailored to Your Exact Silhouette</h1>
+          <p class="hero-text">
+            From bridal lehengas and structured blazers to everyday hand-finished kurtas and dresses,
+            every piece is drafted to your measurements and sewn with precision.
+          </p>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">Schedule a Measurement</a>
+            <a href="#services" class="btn btn-outline">Explore Services</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>12+ Years</strong>
+              <span>Master tailoring</span>
+            </div>
+            <div>
+              <strong>4,500+</strong>
+              <span>Custom outfits stitched</span>
+            </div>
+            <div>
+              <strong>7–14 Days</strong>
+              <span>Standard turnaround</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Boutique highlights">
+          <div class="swatch-panel">
+            <span class="badge">Made to Measure</span>
+            <h2>Precision Fit Guarantee</h2>
+            <p>
+              We record 18+ body measurements and offer complimentary fit adjustments after your trial fitting.
+            </p>
+            <ul class="feature-list">
+              <li>French seams &amp; hand-finished hems</li>
+              <li>Custom lining, neckline &amp; sleeve options</li>
+              <li>Fabric sourcing guidance available</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Craftsmanship Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Our Craft</p>
+          <h2>Where Traditional Technique Meets Modern Fit</h2>
+          <p>
+            Off-the-rack sizing forces your body to adapt to the garment. Custom stitching does the opposite—building
+            structure, ease, and drape around how you actually stand, move, and wear your clothes.
+          </p>
+        </div>
+
+        <div class="three-col-grid">
+          <article class="info-card">
+            <h3>Individual Pattern Drafting</h3>
+            <p>
+              No recycled store templates. We draft individual paper patterns tailored to shoulder slope, posture, and proportion.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Curated Trims &amp; Linings</h3>
+            <p>
+              Breathable cotton and mulmul linings, concealed zippers, horn or fabric buttons, and neat internal finishing.
+            </p>
+          </article>
+          <article class="info-card">
+            <h3>Trial &amp; Fine-Tuning</h3>
+            <p>
+              Complex bridal, ethnic, and structured pieces include a fitting check so neckline, waist, and length sit cleanly.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section with Filter Tabs -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Stitching Menu</p>
+          <h2>Custom Stitching &amp; Alteration Services</h2>
+          <p>Filter by category to view starting stitching charges and typical completion timelines.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Service categories">
+          <button class="filter-btn active" data-category="all" role="tab" aria-selected="true">All Services</button>
+          <button class="filter-btn" data-category="ethnic" role="tab" aria-selected="false">Ethnic &amp; Festive</button>
+          <button class="filter-btn" data-category="western" role="tab" aria-selected="false">Western &amp; Formal</button>
+          <button class="filter-btn" data-category="alterations" role="tab" aria-selected="false">Alterations &amp; Care</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Ethnic -->
+          <article class="service-card" data-category="ethnic">
+            <div class="service-top">
+              <span class="tag">Ethnic &amp; Festive</span>
+              <span class="price">From ₹1,200</span>
+            </div>
+            <h3>Designer Salwar Kameez / Suit</h3>
+            <p>Custom collar or neckline, sleeve styling, and matching bottom with soft cotton or crepe lining.</p>
+            <span class="turnaround">Turnaround: 5–7 days</span>
+          </article>
+
+          <article class="service-card" data-category="ethnic">
+            <div class="service-top">
+              <span class="tag">Ethnic &amp; Festive</span>
+              <span class="price">From ₹1,800</span>
+            </div>
+            <h3>Padded Blouse &amp; Saree Fall/Pico</h3>
+            <p>Structured dart placement, back tie or hook closure, optional cups, plus clean fall stitching and pico.</p>
+            <span class="turnaround">Turnaround: 4–6 days</span>
+          </article>
+
+          <article class="service-card" data-category="ethnic">
+            <div class="service-top">
+              <span class="tag">Ethnic &amp; Festive</span>
+              <span class="price">From ₹4,500</span>
+            </div>
+            <h3>Bridal &amp; Festive Lehenga Set</h3>
+            <p>Can-can volume adjustment, waist belt finishing, embroidered blouse tailoring, and dupatta edging.</p>
+            <span class="turnaround">Turnaround: 14–21 days</span>
+          </article>
+
+          <!-- Western -->
+          <article class="service-card" data-category="western">
+            <div class="service-top">
+              <span class="tag">Western &amp; Formal</span>
+              <span class="price">From ₹1,650</span>
+            </div>
+            <h3>Tailored Dresses &amp; Co-ord Sets</h3>
+            <p>Clean princess seams, invisible zippers, and balanced drape for linen, satin, poplin, or silk blends.</p>
+            <span class="turnaround">Turnaround: 7–10 days</span>
+          </article>
+
+          <article class="service-card" data-category="western">
+            <div class="service-top">
+              <span class="tag">Western &amp; Formal</span>
+              <span class="price">From ₹3,800</span>
+            </div>
+            <h3>Structured Blazers &amp; Trousers</h3>
+            <p>Crisp lapels, shoulder shaping, welt pockets, and tapered or wide-leg trousers cut for clean lines.</p>
+            <span class="turnaround">Turnaround: 10–14 days</span>
+          </article>
+
+          <!-- Alterations -->
+          <article class="service-card" data-category="alterations">
+            <div class="service-top">
+              <span class="tag">Alterations &amp; Care</span>
+              <span class="price">From ₹350</span>
+            </div>
+            <h3>Precision Resizing &amp; Hemming</h3>
+            <p>Taking in waist or bust, preserving original hems on denim or trousers, and zipper or seam repairs.</p>
+            <span class="turnaround">Turnaround: 2–4 days</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Simple Workflow</p>
+          <h2>How Your Custom Order Comes Together</h2>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number">01</span>
+            <h3>Consultation &amp; Measurements</h3>
+            <p>Bring your fabric or pick a style reference. We take detailed measurements and confirm design details.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">02</span>
+            <h3>Pattern &amp; Cutting</h3>
+            <p>Your pattern is drafted and fabric is cut carefully along the grain before stitching begins.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">03</span>
+            <h3>Trial &amp; Final Polish</h3>
+            <p>Test the fit on intricate garments, apply any final tweaks, steam-press, and pack for pickup.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Client Notes</p>
+          <h2>Loved by Regular &amp; Occasion Clients</h2>
+        </div>
+
+        <div class="three-col-grid">
+          <blockquote class="quote-card">
+            <p>“My festive blouse and suit fit on the very first try without pulling at the shoulders or armholes.”</p>
+            <footer>— Meera K., Custom Suit &amp; Blouse</footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p>“They turned two yards of raw silk into a clean, lined midi dress in eight days. Neat inside and out.”</p>
+            <footer>— Simran D., Tailored Dress</footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p>“Honest advice on what neckline and fabric weight worked best for my event, delivered right on schedule.”</p>
+            <footer>— Ananya S., Festive Lehenga</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking / Measurement Request Section -->
+    <section class="section booking-section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-info">
+          <p class="eyebrow">Book an Appointment</p>
+          <h2>Reserve a Measurement or Fabric Drop-Off Slot</h2>
+          <p>
+            Share your preferred garment type, event date, and contact details. Our tailor team will confirm your
+            appointment window.
+          </p>
+          <div class="contact-details">
+            <p><strong>Studio Hours:</strong> Tue–Sun, 10:30 AM – 7:30 PM</p>
+            <p><strong>Phone / WhatsApp:</strong> +91 98765 43210</p>
+            <p><strong>Email:</strong> hello@aureliaatelier.example</p>
+          </div>
+        </div>
+
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="form-row">
+            <label for="clientName">Full Name</label>
+            <input type="text" id="clientName" name="clientName" placeholder="e.g., Priya Sharma" required />
+            <small class="error-msg" id="nameError"></small>
+          </div>
+
+          <div class="form-row two-col">
+            <div>
+              <label for="clientPhone">Phone Number</label>
+              <input type="tel" id="clientPhone" name="clientPhone" placeholder="10-digit mobile number" required />
+              <small class="error-msg" id="phoneError"></small>
+            </div>
+            <div>
+              <label for="garmentType">Garment / Service</label>
+              <select id="garmentType" name="garmentType">
+                <option value="Salwar Kameez / Suit">Salwar Kameez / Suit</option>
+                <option value="Blouse & Saree Finishing">Blouse &amp; Saree Finishing</option>
+                <option value="Lehenga / Festive Set">Lehenga / Festive Set</option>
+                <option value="Dress / Blazer / Trousers">Dress / Blazer / Trousers</option>
+                <option value="Alterations">Alterations</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row two-col">
+            <div>
+              <label for="preferredDate">Preferred Date</label>
+              <input type="date" id="preferredDate" name="preferredDate" required />
+              <small class="error-msg" id="dateError"></small>
+            </div>
+            <div>
+              <label for="fabricStatus">Fabric Status</label>
+              <select id="fabricStatus" name="fabricStatus">
+                <option value="I have my own fabric">I have my own fabric</option>
+                <option value="Need help sourcing fabric">Need help sourcing fabric</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="designNotes">Neckline, Sleeve or Event Notes (Optional)</label>
+            <textarea id="designNotes" name="designNotes" rows="3" placeholder="Share event date, reference style, or fit preferences..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Request Appointment</button>
+
+          <div class="form-confirmation" id="formConfirmation" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear"></span> Aurelia Atelier. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#about">Our Craft</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Book Fitting</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
